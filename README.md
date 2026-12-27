@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Ritika Parwani! 👋
 
-<!--
-**parwaniritika2k4-afk/parwaniritika2k4-afk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BSCS Student | Aspiring Data Analyst
 
-Here are some ideas to get you started:
+💻 Passionate about Data Analytics, Prompt Engineering, Generative AI, and Technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 **Skills & Tools**
+- Microsoft Excel (Advanced)
+- SQL
+- Power BI
+- Data Analysis & Data Visualization
+- Data Cleaning & Data Processing
+- Python (Learning)
+
+🤖 **AI & Generative AI**
+- Prompt Engineering
+- Generative AI Tools
+- AI-Powered Content Creation
+- Prompt Design & Optimization
+- Exploring AI Applications
+
+🌱 **Currently Learning**
+- Advanced Data Analytics
+- Python for Data Analysis
+- Generative AI & AI Tools
+- Prompt Engineering Techniques
+- Data Visualization & Business Intelligence
+
+🎯 **Career Goals**
+
+Aspiring Data Analyst and Prompt Engineer, passionate about transforming data into meaningful insights and exploring innovative applications of Generative AI to solve real-world problems.
+
+📂 **Projects**
+- Data Analytics Projects
+- Excel & Power BI Dashboards
+- SQL Projects
+- Generative AI & Prompt Engineering Projects
+
+📫 **Connect with me**
+- LinkedIn: [www.linkedin.com/in/ritika-devi-411449372]
